@@ -1,0 +1,223 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "user-authentication-tests;login-should-be-success",
+        "keyword": "Scenario Outline",
+        "line": 16,
+        "name": "Login should be success",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 761769300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the practice application",
+            "match": {
+              "location": "src\\tests\\steps\\login.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1975237000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "User enter the username as \"name2\"",
+            "match": {
+              "location": "src\\tests\\steps\\login.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 49735499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "User enter the password as \"Password1!#\"",
+            "match": {
+              "location": "src\\tests\\steps\\login.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12601200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "User click on the login button",
+            "match": {
+              "location": "src\\tests\\steps\\login.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2371776099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "Login should be success",
+            "match": {
+              "location": "src\\tests\\steps\\login.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10395999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "Menu \"Biography\" is visible",
+            "match": {
+              "location": "src\\tests\\steps\\login.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1980926700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 36745999
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "user-authentication-tests;login-should-be-success",
+        "keyword": "Scenario Outline",
+        "line": 17,
+        "name": "Login should be success",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 722240299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the practice application",
+            "match": {
+              "location": "src\\tests\\steps\\login.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1910360299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "User enter the username as \"name2\"",
+            "match": {
+              "location": "src\\tests\\steps\\login.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 41680999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "User enter the password as \"Password1!#\"",
+            "match": {
+              "location": "src\\tests\\steps\\login.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14250000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "User click on the login button",
+            "match": {
+              "location": "src\\tests\\steps\\login.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 105586200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "Login should be success",
+            "match": {
+              "location": "src\\tests\\steps\\login.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10940400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "Menu \"Fiction\" is visible",
+            "match": {
+              "location": "src\\tests\\steps\\login.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1971348500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 36788800
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "user-authentication-tests",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "User Authentication tests",
+    "tags": [],
+    "uri": "src\\tests\\features\\login.feature"
+  }
+]
